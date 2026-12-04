@@ -1,0 +1,24 @@
+{
+  "pipelines": {
+    "my-channel": "examples/minimal-pipeline"
+  },
+  "agent": "claude",
+  "agents": {
+    "claude": {"command": "claude", "model": "", "max_budget_usd": 15, "allowed_tools": []},
+    "codex": {"command": "codex", "model": ""},
+    "gemini": {"command": "gemini", "model": ""},
+    "my-agent": {"type": "command", "args": ["my-agent", "--prompt-file", "{prompt_file}"]}
+  },
+  "channel_agents": {
+    "my-channel": "claude"
+  },
+  "channel_prompts": {
+    "my-channel": "config/prompts/example.md"
+  },
+  "script_gate": true,
+  "stall_minutes": 20,
+  "stats_refresh_minutes": 60,
+  "publish_time": "13:05",
+  "prompt_file": "config/studio_prompt.md",
+  "theme": "system"
+}

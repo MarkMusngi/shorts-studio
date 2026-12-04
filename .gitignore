@@ -1,0 +1,33 @@
+# Secrets: OAuth client, tokens, local overrides
+credentials/*
+!credentials/.gitkeep
+client_secret*.json
+*token*.json
+*.dpapi
+.env
+
+# Local state and media
+database/*
+!database/.gitkeep
+logs/*
+!logs/.gitkeep
+channels/*
+!channels/.gitkeep
+
+*.lnk
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Personal Studio settings (see config/studio.example.json)
+config/studio.json
+config/*.local-backup.json
+config/prompts/*
+!config/prompts/example.md
+
+# Docs scratch
+docs/ui_review/
+docs/dashboard.png

@@ -1,0 +1,11 @@
+{
+  "title": "Example AI Animation",
+  "description": "An original animated story.",
+  "tags": ["animation", "AI animation", "cartoon"],
+  "category_id": "1",
+  "privacy_status": "private",
+  "scheduled_publish_time": "2026-12-05T12:00:00+08:00",
+  "thumbnail": "example.jpg",
+  "made_for_kids": false,
+  "contains_synthetic_media": true
+}

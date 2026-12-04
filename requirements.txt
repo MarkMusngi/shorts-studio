@@ -1,0 +1,10 @@
+google-api-python-client>=2.202,<3
+google-auth>=2.63,<3
+google-auth-oauthlib>=1.5,<2
+google-auth-httplib2>=0.4,<1
+APScheduler>=3.11,<4
+watchdog>=7.1,<8
+tzdata>=2026.6
+pytest>=9.2,<10
+pillow>=11,<13
+sv-ttk==2.6.1

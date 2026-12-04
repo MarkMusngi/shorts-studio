@@ -1,0 +1,18 @@
+{
+  "timezone": "Asia/Manila",
+  "upload_times": ["12:00", "18:00", "21:00"],
+  "max_uploads_per_day": 3,
+  "auto_upload": true,
+  "shorts_only": true,
+  "min_publish_lead_minutes": 60,
+  "thumbnail_delay_minutes": 10,
+  "file_stable_seconds": 30,
+  "rescan_interval_seconds": 300,
+  "max_retries": 8,
+  "retry_base_seconds": 60,
+  "retry_max_seconds": 21600,
+  "upload_chunk_mb": 8,
+  "log_level": "INFO",
+  "log_max_mb": 5,
+  "log_backups": 5
+}
